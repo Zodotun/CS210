@@ -1,6 +1,6 @@
-#include "request.h"
+#include "../request.h"
 #include "webserver.cpp"
-#include "loadbalancer.h"
+#include "../loadbalancer.h"
 
 #include <iostream>
 #include <ctime>
@@ -67,7 +67,7 @@ int main()
          /*
           * Autograder does not like Processed Request
           */
-         // cout << " processed request from " << r.source << " to " << r.destination ;
+         cout << " processed request from " << r.source << " to " << r.destination ;
          cout << endl;
 		 
          // then give it a new request
